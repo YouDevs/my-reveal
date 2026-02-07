@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Junior Jobs = Boss Battles (Reveal.js)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Reveal -->
+  <link rel="stylesheet" href="dist/reset.css" />
+  <link rel="stylesheet" href="dist/reveal.css" />
+  <link rel="stylesheet" href="dist/theme/black.css" id="theme" />
+  <link rel="stylesheet" href="plugin/highlight/monokai.css" />
+
+  <style>
+    :root{
+      --bg: #0b0f14;
+      --panel: rgba(255,255,255,.08);
+      --panel2: rgba(255,255,255,.12);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.68);
+      --accent: #56a6ff;
+      --danger: #ff5c7a;
+      --good: #49d17a;
+      --radius: 22px;
+    }
+
+    /* Global look */
+    .reveal{
+      color: var(--text);
+      background:
+        radial-gradient(1000px 650px at 50% 25%, rgba(86,166,255,.14), transparent 60%),
+        radial-gradient(900px 600px at 20% 80%, rgba(73,209,122,.10), transparent 60%),
+        var(--bg);
+    }
+
+    /* Make slides feel like a “canvas” */
+    /* .reveal .slides section{
+      text-align: left;
+    } */
+
+    /* Typography tuning */
+    .kicker{
+      font-size: 22px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .title{
+      font-size: 78px;
+      line-height: 1.02;
+      font-weight: 900;
+      margin: 0;
+    }
+    .subtitle{
+      font-size: 34px;
+      color: var(--muted);
+      margin-top: 18px;
+      line-height: 1.35;
+    }
+    .big{
+      font-size: 96px;
+      font-weight: 950;
+      line-height: 1;
+      margin: 0;
+    }
+
+    /* Blocks */
+    /* .canvas{ position: relative; width: 100%; height: 100%; } */
+    .box{
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 12px 50px rgba(0,0,0,.28);
+    }
+    .box:hover{ background: var(--panel2); }
+
+    .chip-row{ gap:12px; margin-top:16px; }
+    .chip{
+      display:inline-flex; align-items:center; gap:10px;
+      font-size: 24px;
+      padding: 12px 16px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      color: rgba(255,255,255,.78);
+    }
+    .chip b{ color: var(--text); font-weight: 900; }
+
+    .accent{ color: var(--accent); font-weight: 900; }
+    .danger{ color: var(--danger); font-weight: 950; }
+    .good{ color: var(--good); font-weight: 950; }
+
+    /* Position helpers (you can tweak fast) */
+
+    .w-60{ width: 60%; }
+    .w-50{ width: 50%; }
+    .w-45{ width: 45%; }
+    .w-40{ width: 40%; }
+    .w-35{ width: 35%; }
+    .w-30{ width: 30%; }
+    .h-40{ height: 40%; }
+    .h-45{ height: 45%; }
+    .h-50{ height: 50%; }
+
+    /* Image panel */
+    .img{
+      padding:0; overflow:hidden;
+      background: rgba(255,255,255,.04);
+    }
+    .img img{
+      width:100%; height:100%;
+      object-fit: cover;
+      display:block;
+      filter: saturate(1.05) contrast(1.06);
+      opacity: .92;
+    }
+
+    /* Small “HUD” */
+    .footer-note{
+      position:absolute;
+      left: 2%;
+      bottom: 3%;
+      font-size: 20px;
+      color: rgba(255,255,255,.45);
+      user-select:none;
+    }
+
+    /* Reveal overrides */
+    .reveal .progress{ height: 6px; }
+    .reveal .controls{ opacity: .35; }
+
+    /* Make fragments feel snappy */
+    .fragment.fade-up { transform: translateY(10px); }
+  </style>
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- SLIDE 1: “You graduate…” -->
+    <section
+        data-transition="fade"
+        data-background-gradient="radial-gradient(circle at 30% 20%, rgba(86,166,255,.22), transparent 45%), linear-gradient(180deg, #070b10, #0b0f14)"
+    >
+
+        <div class="kicker fragment fade-up">🎓 Acto 1</div>
+        <h1 class="title fragment fade-up">Te gradúas.</h1>
+        <p class="subtitle fragment fade-up">
+            Ya tienes el <span class="accent">título</span>, el <span class="accent">GitHub portfolio</span>,
+            un par de proyectos personales que hicieron llorar tu laptop…
+        </p>
+
+        <div class="chip-row fragment fade-up">
+            <span class="chip">✅ <b>Degree</b></span>
+            <span class="chip">✅ <b>Portfolio</b></span>
+            <span class="chip">✅ <b>Projects</b></span>
+            <span class="chip">🔥 <b>LeetCode streak</b> más viejo que tu perro</span>
+        </div>
+
+        <div class="box abs fragment fade-up" style="margin-top: 16px;">
+            <div style="font-size:28px; line-height:1.35; color: var(--muted);">
+                Estás emocionado. <span class="accent">“Ahora sí…”</span><br/>
+                <span style="color:var(--text); font-weight:900;">Es el momento de aplicar</span> a vacantes junior.
+            </div>
+        </div>
+
+        <div class="box img abs w-50 h-50 fragment fade-up" style="right:0; bottom: 10%;">
+            <!-- Reemplaza por tu imagen: screenshot LinkedIn / tablero jobs -->
+            <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1600&auto=format&fit=crop" alt="coding" />
+        </div>
+
+        <!-- <div class="footer-note">Tip: usa <b>Espacio</b> para avanzar por fragments</div> -->
+
+      </section>
+
+      <!-- SLIDE 2: “Open LinkedIn and BAM” -->
+      <section data-transition="fade" data-background-gradient="radial-gradient(circle at 70% 20%, rgba(255,92,122,.18), transparent 45%), linear-gradient(180deg, #070b10, #0b0f14)">
+        <div class="canvas">
+
+          <div class="kicker fragment fade-up">💥 Acto 2</div>
+          <h2 class="title fragment fade-up" style="font-size:72px;">Abres LinkedIn y…</h2>
+          <h3 class="big fragment fade-up danger">BAM</h3>
+
+          <div class="box abs w-60 fragment fade-up" style="left:0; top: 36%;">
+            <div style="font-size:28px; line-height:1.4; color: var(--text); font-weight:900;">
+              “Entry level position”
+              <span style="font-weight:800; color: var(--muted);">— must have —</span>
+              <span class="danger">5+ years experience</span>
+            </div>
+            <div class="chip-row" style="margin-top:14px;">
+              <span class="chip fragment fade-up">⚛️ <b>React</b></span>
+              <span class="chip fragment fade-up">🅰️ <b>Angular</b></span>
+              <span class="chip fragment fade-up">🟩 <b>Vue</b></span>
+              <span class="chip fragment fade-up">☁️ <b>Cloud</b></span>
+              <span class="chip fragment fade-up">📦 <b>Microservices</b></span>
+              <span class="chip fragment fade-up">🔗 <b>Blockchain</b></span>
+              <span class="chip fragment fade-up">🧪 <b>DevOps</b></span>
+              <span class="chip fragment fade-up">🎓 <b>PhD</b> (preferible)</span>
+            </div>
+          </div>
+
+          <div class="box abs w-35 fragment fade-up" style="right:0; top: 36%;">
+            <div style="font-size:28px; line-height:1.35; color: var(--muted);">
+              Tú te ríes…<br/>
+              <span style="color:var(--text); font-weight:900;">“Seguro es broma.”</span>
+            </div>
+            <div class="big fragment fade-up" style="font-size:72px; margin-top:12px;">No lo es.</div>
+            <div class="subtitle fragment fade-up" style="font-size:26px;">
+              Están <span class="danger">dead serious</span>.
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SLIDE 3: Quick CTA (like/subscribe) -->
+      <section data-transition="fade">
+        <div class="canvas">
+          <div class="kicker fragment fade-up">🧠 Antes de seguir…</div>
+          <h2 class="title fragment fade-up" style="font-size:70px;">
+            Dale <span class="accent">like</span> y suscríbete
+          </h2>
+          <p class="subtitle fragment fade-up">
+            para convertirte en un <span style="font-weight:900; color:var(--text);">fellow codehead</span>.
+          </p>
+
+          <div class="box abs w-50 fragment fade-up" style="left:0; bottom: 12%;">
+            <div style="font-size:28px; line-height:1.4; color:var(--muted);">
+              (Esta slide es oro para tu ritmo de video: pausa corta + CTA + continúas la historia.)
+            </div>
+          </div>
+
+          <div class="box img abs w-45 h-45 fragment fade-up" style="right:0; bottom: 10%;">
+            <!-- Reemplaza por tu imagen/mascota/branding -->
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1600&auto=format&fit=crop" alt="workspace" />
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: “Junior positions read like Boss Battles” -->
+      <section data-transition="fade" data-background-gradient="radial-gradient(circle at 35% 30%, rgba(73,209,122,.15), transparent 52%), linear-gradient(180deg, #070b10, #0b0f14)">
+        <div class="canvas">
+
+          <div class="kicker fragment fade-up">🕹️ Plot twist</div>
+          <h2 class="title fragment fade-up" style="font-size:72px;">
+            Vacantes junior que se leen como <span class="accent">Boss Battles</span>
+          </h2>
+
+          <div class="box abs w-60 fragment fade-up" style="left:0; top: 36%;">
+            <div style="font-size:28px; line-height:1.45; color:var(--muted);">
+              Tú piensas que “junior” significa que una empresa va a darle chance
+              a alguien que aún está aprendiendo…
+            </div>
+            <div style="font-size:34px; margin-top:14px; font-weight:950;">
+              Pero aparentemente “junior” ahora significa:
+            </div>
+
+            <div class="chip-row" style="margin-top:12px;">
+              <span class="chip fragment fade-up">🧠 <b>Senior engineer</b></span>
+              <span class="chip fragment fade-up">💸 que cuesta menos</span>
+              <span class="chip fragment fade-up">🤐 y no hace preguntas</span>
+            </div>
+          </div>
+
+          <div class="box abs w-35 fragment fade-up" style="right:0; top: 36%;">
+            <div style="font-size:26px; color:var(--muted); line-height:1.45;">
+              Hay algo… <span style="color:var(--text); font-weight:900;">oscura y poéticamente</span><br/>
+              hermoso en un trabajo etiquetado como “nivel 1”…
+            </div>
+            <div class="big fragment fade-up good" style="font-size:70px; margin-top:12px;">
+              …que en realidad es nivel final.
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SLIDE 5: Optional “End beat” -->
+      <section data-transition="fade">
+        <div class="canvas">
+          <div class="kicker fragment fade-up">✅ Cierre del fragmento</div>
+          <h2 class="title fragment fade-up" style="font-size:74px;">
+            Si esto te ha pasado…
+          </h2>
+          <p class="subtitle fragment fade-up">
+            no estás loco. Solo estás viendo el mercado tal cual es.
+          </p>
+
+          <div class="box abs w-60 fragment fade-up" style="left:0; bottom: 14%;">
+            <div style="font-size:28px; line-height:1.45; color:var(--muted);">
+              En la siguiente slide podrías meter tu giro:
+              <span class="accent">“Cómo responder a estas vacantes sin frustrarte”</span>,
+              o <span class="accent">“Qué aprender realmente para romper el filtro”</span>.
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="dist/reveal.js"></script>
+  <script src="plugin/zoom/zoom.js"></script>
+  <script src="plugin/notes/notes.js"></script>
+  <script src="plugin/search/search.js"></script>
+  <script src="plugin/markdown/markdown.js"></script>
+  <script src="plugin/highlight/highlight.js"></script>
+
+  <script>
+    Reveal.initialize({
+      hash: true,
+      controls: true,
+      progress: true,
+      center: false,
+      slideNumber: true,
+
+      transition: "fade",
+      backgroundTransition: "fade",
+
+      // Nice for video recording
+      width: 1920,
+      height: 1080,
+      margin: 0.04,
+
+      plugins: [ RevealZoom, RevealNotes, RevealSearch, RevealMarkdown, RevealHighlight ]
+    });
+  </script>
+</body>
+</html>
